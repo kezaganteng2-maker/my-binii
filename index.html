@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perkenalan Kelas 11 TBSM</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f9ff;
+            color: #333;
+            line-height: 1.6;
+            background-image: linear-gradient(to bottom, #e8f1ff, #f5f9ff);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px 0;
+            border-bottom: 2px solid #d0e3ff;
+            margin-bottom: 30px;
+        }
+        
+        .logo-sekolah {
+            width: 80px;
+            height: 80px;
+            background-color: #2c5aa0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            color: white;
+            font-size: 30px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c5aa0;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+        
+        .subtitle {
+            color: #5a7db0;
+            font-size: 18px;
+            font-weight: 500;
+        }
+        
+        .content-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .info-box {
+            flex: 1;
+            min-width: 300px;
+            background-color: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+            border: 1px solid #e1edff;
+        }
+        
+        .info-title {
+            color: #2c5aa0;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e8f1ff;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .info-title i {
+            font-size: 22px;
+        }
+        
+        .siswa-card {
+            background-color: #f9fbff;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid #4a7bc2;
+            transition: transform 0.3s ease;
+        }
+        
+        .siswa-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+        }
+        
+        .siswa-nama {
+            color: #2c5aa0;
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+        
+        .siswa-detail {
+            color: #666;
+            margin-top: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .motivasi-box {
+            background-color: #fff8e1;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 20px;
+            border-left: 4px solid #ffc107;
+        }
+        
+        .motivasi-title {
+            color: #d4a500;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .jurusan-info {
+            background-color: #e8f5e9;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 20px;
+            border-left: 4px solid #4caf50;
+        }
+        
+        .jurusan-title {
+            color: #2e7d32;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            color: #666;
+            border-top: 1px solid #d0e3ff;
+            font-size: 14px;
+        }
+        
+        .kelas-info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            margin-top: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .kelas-badge {
+            background-color: #2c5aa0;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+        
+        @media (max-width: 768px) {
+            .content-wrapper {
+                flex-direction: column;
+            }
+            
+            .info-box {
+                min-width: 100%;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-sekolah">
+                <i class="fas fa-school"></i>
+            </div>
+            <h1>PERKENALAN KELAS 11</h1>
+            <p class="subtitle">Jurusan Teknik Bisnis Sepeda Motor</p>
+            <div class="kelas-info">
+                <span class="kelas-badge">Kelas 11-2</span>
+                <span>Tahun Pelajaran 2023/2024</span>
+            </div>
+        </header>
+
+        <div class="content-wrapper">
+            <div class="info-box">
+                <h2 class="info-title"><i class="fas fa-users"></i> Profil Siswa</h2>
+                
+                <div class="siswa-card">
+                    <h3 class="siswa-nama">Muhammad Kheza Pratama</h3>
+                    <p>Siswa Kelas 11-2 Jurusan Teknik Bisnis Sepeda Motor</p>
+                    <div class="siswa-detail">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Bersemangat dalam mempelajari sistem kerja mesin sepeda motor</span>
+                    </div>
+                    <div class="siswa-detail">
+                        <i class="fas fa-cogs"></i>
+                        <span>Minat: Teknik mesin, bisnis otomotif, dan kewirausahaan</span>
+                    </div>
+                </div>
+                
+                <div class="siswa-card">
+                    <h3 class="siswa-nama">Apri Hermawan</h3>
+                    <p>Siswa Kelas 11-2 Jurusan Teknik Bisnis Sepeda Motor</p>
+                    <div class="siswa-detail">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Fokus pada pengembangan keterampilan bisnis di bidang otomotif</span>
+                    </div>
+                    <div class="siswa-detail">
+                        <i class="fas fa-cogs"></i>
+                        <span>Minat: Manajemen bengkel, pemasaran sparepart, dan servis motor</span>
+                    </div>
+                </div>
+                
+                <div class="motivasi-box">
+                    <h4 class="motivasi-title"><i class="fas fa-quote-left"></i> Motivasi Kami</h4>
+                    <p>"Menjadi ahli di bidang teknik sepeda motor sekaligus pengusaha otomotif yang sukses dan berintegritas."</p>
+                </div>
+            </div>
+            
+            <div class="info-box">
+                <h2 class="info-title"><i class="fas fa-info-circle"></i> Tentang Jurusan</h2>
+                
+                <p>Jurusan Teknik Bisnis Sepeda Motor (TBSM) mempersiapkan siswa untuk memiliki kompetensi dalam bidang teknik sepeda motor serta kemampuan berwirausaha di bidang otomotif.</p>
+                
+                <div class="jurusan-info">
+                    <h4 class="jurusan-title"><i class="fas fa-wrench"></i> Kompetensi Keahlian</h4>
+                    <ul style="padding-left: 20px; margin-top: 10px;">
+                        <li>Perbaikan engine sepeda motor</li>
+                        <li>Perawatan dan perbaikan sasis</li>
+                        <li>Kelistrikan sepeda motor</li>
+                        <li>Manajemen bengkel sepeda motor</li>
+                        <li>Kewirausahaan di bidang otomotif</li>
+                    </ul>
+                </div>
+                
+                <h3 class="info-title" style="margin-top: 30px; font-size: 20px;"><i class="fas fa-calendar-alt"></i> Agenda Kelas</h3>
+                <div id="agenda-kelas">
+                    <p>Agenda akan dimuat di sini...</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Website Perkenalan Kelas 11-2 TBSM</p>
+            <p>© 2023 - Dibuat dengan semangat belajar</p>
+        </footer>
+    </div>
+
+    <script>
+        // Data agenda kelas
+        const agendaKelas = [
+            { hari: "Senin", kegiatan: "Pelajaran Teori TBSM", waktu: "08.00 - 10.30" },
+            { hari: "Selasa", kegiatan: "Praktikum Servis Motor", waktu: "09.00 - 12.00" },
+            { hari: "Rabu", kegiatan: "Kewirausahaan Otomotif", waktu: "08.30 - 11.00" },
+            { hari: "Kamis", kegiatan: "Pelajaran Sistem Kelistrikan", waktu: "09.30 - 12.00" },
+            { hari: "Jumat", kegiatan: "Sholat Jumat & Pembinaan", waktu: "07.30 - 11.00" }
+        ];
+        
+        // Fungsi untuk menampilkan agenda
+        function tampilkanAgenda() {
+            const agendaContainer = document.getElementById('agenda-kelas');
+            let agendaHTML = '';
+            
+            agendaKelas.forEach(item => {
+                agendaHTML += `
+                    <div class="siswa-card" style="margin-bottom: 15px; padding: 15px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <div>
+                                <strong style="color: #2c5aa0;">${item.hari}</strong>
+                                <p style="margin-top: 5px;">${item.kegiatan}</p>
+                            </div>
+                            <div style="background-color: #e8f1ff; padding: 5px 12px; border-radius: 15px; color: #2c5aa0; font-weight: 500;">
+                                ${item.waktu}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            agendaContainer.innerHTML = agendaHTML;
+        }
+        
+        // Fungsi untuk mendapatkan salam berdasarkan waktu
+        function getSalam() {
+            const jam = new Date().getHours();
+            if (jam < 12) return "Selamat Pagi";
+            if (jam < 15) return "Selamat Siang";
+            if (jam < 19) return "Selamat Sore";
+            return "Selamat Malam";
+        }
+        
+        // Menambahkan salam di header setelah halaman dimuat
+        document.addEventListener('DOMContentLoaded', function() {
+            tampilkanAgenda();
+            
+            // Menambahkan salam ke header
+            const header = document.querySelector('header h1');
+            const salam = document.createElement('p');
+            salam.className = 'subtitle';
+            salam.style.marginTop = '5px';
+            salam.style.fontSize = '16px';
+            salam.textContent = getSalam() + '! Selamat datang di halaman perkenalan kami.';
+            header.parentNode.insertBefore(salam, header.nextSibling);
+            
+            // Menambahkan efek interaktif pada kartu siswa
+            const siswaCards = document.querySelectorAll('.siswa-card');
+            siswaCards.forEach(card => {
+                card.addEventListener('click', function() {
+                    const nama = this.querySelector('.siswa-nama').textContent;
+                    alert(`Halo! Saya ${nama}, siswa kelas 11-2 TBSM. Senang berkenalan dengan Anda!`);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
